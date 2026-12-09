@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "BCB",
+    " A "
+  ],
+  "key": {
+    "A": "arcana:arcane_shard",
+    "B": "minecraft:iron_nugget",
+    "C": "arcana:arcane_crystal"
+  },
+  "result": {
+    "id": "arcana:arcane_amulet"
+  }
+}
