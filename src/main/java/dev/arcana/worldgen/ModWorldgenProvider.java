@@ -4,9 +4,12 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricDynamicRegistryProvider
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
+import org.jspecify.annotations.NullMarked;
+
 import java.util.concurrent.CompletableFuture;
 
 
+@NullMarked
 public class ModWorldgenProvider extends FabricDynamicRegistryProvider {
     public ModWorldgenProvider(
             FabricPackOutput output,
