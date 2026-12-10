@@ -1,9 +1,38 @@
 # Arcana
 
+**A Minecraft Java mod focused on learning programming and exploring magical mechanics.**
+
+Arcana is a personal mod development project created to explore Java programming, object-oriented programming (OOP), and Minecraft modding through the Fabric ecosystem.
+
+The project is developed step by step, combining programming concepts with custom items, blocks, recipes, and magical mechanics.
+
+## Features
+
+- **Arcane Shard** — A magical item that releases arcane particles.
+- **Arcane Stone** — A custom ore that generates naturally in the Overworld.
+- **Arcane Crystal** — A refined magical material obtained by smelting Arcane Shards.
+- **Arcane Amulet** — A magical item that releases particles and provides a movement impulse.
+
+## Technologies
+
+- Java 25
+- Minecraft 26.3
+- Fabric
+- Fabric API
+- Gradle
+
+## Project Goals
+
+- Improve Java programming skills.
+- Practice object-oriented programming.
+- Learn Minecraft mod development with Fabric.
+- Explore custom world generation, item registration, recipes, and gameplay mechanics.
+
 ## Setup
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+For development environment setup instructions, please refer to the [Fabric Documentation](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up).
 
 ## License
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+The original Arcana code is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
