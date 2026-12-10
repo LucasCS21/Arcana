@@ -36,3 +36,10 @@ For development environment setup instructions, please refer to the [Fabric Docu
 
 The original Arcana code is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
+## Screenshots
+
+### Arcane Stone
+![Arcane Stone](screenshots/arcane-stone.png)
+
+### Arcane Shard
+![Arcane Shard](screenshots/arcane-shard.png)
