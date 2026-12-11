@@ -3,7 +3,7 @@
 
 All notable changes to Arcana will be documented here.
 
-## [Unreleased]
+## [0.1.0] - 2026-12-10
 
 ### Added
 - Arcane Shard item and particle effects.
