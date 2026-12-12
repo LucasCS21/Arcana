@@ -30,6 +30,24 @@ public class ModBlocks {
             new Item.Properties().setId(ARCANE_STONE_ITEM_KEY)
     );
 
+
+    public static final ResourceKey<Block> ARCANE_WORKBENCH_KEY =
+            ResourceKey.create(Registries.BLOCK, Arcana.id("arcane_workbench"));
+
+    public static final Block ARCANE_WORKBENCH = new ArcaneWorkbenchBlock(
+            BlockBehaviour.Properties.of()
+                    .setId(ARCANE_WORKBENCH_KEY)
+    );
+
+    public static final ResourceKey<Item> ARCANE_WORKBENCH_ITEM_KEY =
+            ResourceKey.create(Registries.ITEM, Arcana.id("arcane_workbench"));
+
+    public static final BlockItem ARCANE_WORKBENCH_ITEM = new BlockItem(
+            ARCANE_WORKBENCH,
+            new Item.Properties().setId(ARCANE_WORKBENCH_ITEM_KEY)
+    );
+
+
     public static void initialize() {
         Registry.register(
                 BuiltInRegistries.BLOCK,
@@ -41,9 +59,27 @@ public class ModBlocks {
                 ARCANE_STONE_ITEM
         );
 
+
+        Registry.register(
+                BuiltInRegistries.BLOCK,
+                ARCANE_WORKBENCH_KEY,
+                ARCANE_WORKBENCH);
+        Registry.register(
+                BuiltInRegistries.ITEM,
+                ARCANE_WORKBENCH_ITEM_KEY,
+                ARCANE_WORKBENCH_ITEM
+        );
+
+
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS)
                 .register(output -> output.accept(
                         new ItemStack(ARCANE_STONE_ITEM),
+                        CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
+                ));
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS)
+                .register(output -> output.accept(
+                        new ItemStack(ARCANE_WORKBENCH_ITEM),
                         CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS
                 ));
     }
