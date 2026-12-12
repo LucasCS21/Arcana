@@ -1,6 +1,7 @@
 package dev.arcana;
 
 import dev.arcana.block.ModBlocks;
+import dev.arcana.block.entity.ModBlockEntities;
 import dev.arcana.item.ModItems;
 import dev.arcana.worldgen.ModWorldgen;
 import net.fabricmc.api.ModInitializer;
@@ -28,6 +29,7 @@ public class Arcana implements ModInitializer {
 		ModItems.initialize();
 		ModBlocks.initialize();
 		ModWorldgen.addFeatures();
+		ModBlockEntities.initialize();
 	}
 
 	public static Identifier id(String path) {
